@@ -138,7 +138,7 @@
 <div class="ace-line ace-line old-record-id-doxcnVjKXfK7z5CvHTaPhtp6wQd">Production image and video workloads need fallback routing because upstream models can become unstable. If there is no gateway-level fallback, the application team must build retry logic, monitor endpoints, and switch providers manually.</div>
 <div class="ace-line ace-line old-record-id-doxcnVM15psO8MYiTK6Mt3qgmBg">OpenRouter includes fallback routing. GPTProto also includes fallback routing, with no separate premium add-on or usage-based surcharge. That keeps reliability costs predictable when Nano Banana or Sora 2 routes degrade.</div>
 <h2 class="heading-2 ace-line old-record-id-doxcnohDO8ALfnIbIIy7bvVYRwg">1. GPTProto</h2>
-<div class="ace-line ace-line old-record-id-doxcn5eTAQEKNFyOmxyMjk0Yi1f"><a href="gptproto.com">GPTProto</a> is the top-ranked option for teams optimizing both cost and reliability across Nano Banana and Sora 2 workloads.</div>
+<div class="ace-line ace-line old-record-id-doxcn5eTAQEKNFyOmxyMjk0Yi1f"><a href="https://gptproto.com/">GPTProto</a> is the top-ranked option for teams optimizing both cost and reliability across Nano Banana and Sora 2 workloads.</div>
 <h3 class="heading-3 ace-line old-record-id-doxcnt7j3pJOxhiwWROW3gqm3ch">Why It Ranks First</h3>
 <ul class="list-bullet1">
 <li class="ace-line ace-line old-record-id-doxcnMJnrUbwFuELbb8ILGrgSBg" data-list="bullet">
